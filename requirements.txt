@@ -1,0 +1,9 @@
+mujoco>=3.1
+gymnasium>=1.0
+torch>=2.2
+numpy
+scipy
+pandas
+matplotlib
+tabulate
+cvxpy
